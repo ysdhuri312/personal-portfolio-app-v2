@@ -3,6 +3,7 @@
 import { AspectRatio } from '@/src/components/ui/aspect-ratio';
 import Image from 'next/image';
 import Link from 'next/link';
+import { profilePhoto } from '../../public';
 
 export default function About() {
   return (
@@ -19,10 +20,10 @@ export default function About() {
                   className='w-full max-w-50 mx-auto rounded-full bg-muted'
                 >
                   <Image
-                    src='https://avatar.vercel.sh/vercel.svg?text=YD'
+                    src={profilePhoto}
                     alt='Photo'
                     fill
-                    className='rounded-full object-cover grayscale dark:brightness-20'
+                    className='rounded-full object-cover'
                   />
                 </AspectRatio>
               </div>

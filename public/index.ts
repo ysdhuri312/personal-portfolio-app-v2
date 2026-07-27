@@ -1,6 +1,7 @@
 /** @format */
 
 import heroImage from './img/hero.svg';
+import profilePhoto from './img/profile-photo.png';
 
 import portfolio from './thumbnails/portfolio.png';
 import yelpCamp from './thumbnails/yelp-camp.png';
@@ -13,6 +14,7 @@ import underConstruction from './icons/under-construction.gif';
 
 export {
   heroImage,
+  profilePhoto,
   portfolio,
   yelpCamp,
   edemy,
